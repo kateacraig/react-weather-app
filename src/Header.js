@@ -11,7 +11,6 @@ export default function Header() {
           id="search-input"
           required
           className="search-form-input"
-          id="search-input"
         />
         <button type="submit" id="search-button" className="search-form-button">
           Search
