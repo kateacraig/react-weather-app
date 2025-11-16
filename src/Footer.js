@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer>
       This project was coded by
-      <a href="https://github.com/kateacraig" target="_blank" rel="noopener">
+      <a href="https://github.com/kateacraig" target="_blank" rel="noreferrer">
         {" "}
         Kate Craig{" "}
       </a>
@@ -13,7 +13,7 @@ export default function Footer() {
       <a
         href="https://github.com/kateacraig/react-weather-app"
         target="_blank"
-        rel="noopener"
+        rel="noreferrer"
       >
         is open-sourced on GitHub{" "}
       </a>
@@ -21,7 +21,7 @@ export default function Footer() {
       <a
         href="https://weatherapp-shecodes-katecraig.netlify.app/"
         target="_blank"
-        rel="noopener"
+        rel="noreferrer"
       >
         hosted on Netlify
       </a>
