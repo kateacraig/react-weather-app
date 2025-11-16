@@ -19,7 +19,7 @@ export default function Footer() {
       </a>
       and is{" "}
       <a
-        href="https://weatherapp-shecodes-katecraig.netlify.app/"
+        href="https://react-weather-app-kc.netlify.app/"
         target="_blank"
         rel="noreferrer"
       >
